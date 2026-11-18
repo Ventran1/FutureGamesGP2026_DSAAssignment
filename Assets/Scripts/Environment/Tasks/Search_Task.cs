@@ -21,22 +21,22 @@ namespace Assets.Scripts.Environment.Tasks
             int high = element.Count - 1;
             int median = (int) ( (low + high) / 2);
 
-            while(element[median].lastExitFromEngineRoom != x && low < high)
+            while(element[median].lastEntranceInEngineRoom != x && low < high)
             {
-                if(element[median].lastExitFromEngineRoom == x) { return median; }
+                if(element[median].lastEntranceInEngineRoom == x) { return median; }
 
-                if(element[median].lastExitFromEngineRoom == null) { low = median + 1; }
+                if(element[median].lastEntranceInEngineRoom == null) { low = median + 1; }
                 //else { high = element[median] - 1; }
 
                 median = (int) ( (low + high) / 2);
 
             }
-            return (element[median].lastExitFromEngineRoom != x) ? -1 : median;
+            return (element[median].lastEntranceInEngineRoom != x) ? -1 : median;
         }
 
         public override void Execute()
         {
-            string x = "2234";
+            string x = "2234-08-09T22:13:12";
 
             List<Student_c> elements = new();
 
@@ -45,9 +45,11 @@ namespace Assets.Scripts.Environment.Tasks
                 elements.Add(employee[i].lastExitFromEngineRoom.ToIntArray()[1] );
             }*/
 
+            BinarySearch(elements, x);
+
             foreach(Student_c employeee in employee) {
 
-                BinarySearch(elements, x);
+                
 
                 Debug.Log("Name: " + employeee.name + ".\n" +
                     "Employee_ID:" + employeee.employeeId + ".\n" +

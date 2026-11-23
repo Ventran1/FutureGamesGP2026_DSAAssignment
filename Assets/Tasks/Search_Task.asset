@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: Search_Task
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Environment.Tasks.Search_Task
   json_file: {fileID: 4900000, guid: b24b39698af735f429e4b8a173b60d86, type: 3}
+  read: {fileID: 11400000, guid: 4162147b8bb3aa147b837e77601e4325, type: 2}

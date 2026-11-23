@@ -3,7 +3,6 @@ using Environment.Tasks;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using TMPro;
 using UnityEngine;
 
 namespace Assets.Scripts.Environment.Tasks
@@ -13,7 +12,7 @@ namespace Assets.Scripts.Environment.Tasks
     {
 
         [SerializeField] private TextAsset json_file;
-        private Student_c[] employee;
+        [SerializeField] private Read read;
 
         private static int BinarySearch(List<Student_c> element ,string x)
         {
@@ -26,7 +25,7 @@ namespace Assets.Scripts.Environment.Tasks
                 if(element[median].lastEntranceInEngineRoom == x) { return median; }
 
                 if(element[median].lastEntranceInEngineRoom == null) { low = median + 1; }
-                //else { high = element[median] - 1; }
+                else { high = element[median].lastEntranceInEngineRoom.Length; }
 
                 median = (int) ( (low + high) / 2);
 
@@ -36,27 +35,23 @@ namespace Assets.Scripts.Environment.Tasks
 
         public override void Execute()
         {
+
             string x = "2234-08-09T22:13:12";
 
-            List<Student_c> elements = new();
-
-            /*for(int i = 0; i < employee.Length; i++)
+            List<Student_c> elements = new(read.employee);
+           
+            for(int i = 0; i < read.employee.Length; i++)
             {
-                elements.Add(employee[i].lastExitFromEngineRoom.ToIntArray()[1] );
-            }*/
-
-            BinarySearch(elements, x);
-
-            foreach(Student_c employeee in employee) {
-
-                
-
-                Debug.Log("Name: " + employeee.name + ".\n" +
-                    "Employee_ID:" + employeee.employeeId + ".\n" +
-                    "Has engine room clearence:" + employeee.hasEngineRoomClearance + ".\n" +
-                    "First Time visit:" + employeee.lastEntranceInEngineRoom + ".\n" +
-                    "Lateset Time visit:" + employeee.lastExitFromEngineRoom + ".\n");
+                elements.Add(read.employee[i] );
             }
+
+            Student_c s = elements[BinarySearch(elements, x)];
+
+                Debug.Log("Name: " + s.name + ".\n" +
+                    "Employee_ID:" + s.employeeId + ".\n" +
+                    "Has engine room clearence:" + s.hasEngineRoomClearance + ".\n" +
+                    "First Time visit:" + s.lastEntranceInEngineRoom + ".\n" +
+                    "Lateset Time visit:" + s.lastExitFromEngineRoom + ".\n");
         }
     }
 }

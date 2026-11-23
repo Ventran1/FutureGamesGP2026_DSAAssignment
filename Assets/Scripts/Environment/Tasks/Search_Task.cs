@@ -47,11 +47,11 @@ namespace Assets.Scripts.Environment.Tasks
 
             Student_c s = elements[BinarySearch(elements, x)];
 
-                Debug.Log("Name: " + s.name + ".\n" +
-                    "Employee_ID:" + s.employeeId + ".\n" +
-                    "Has engine room clearence:" + s.hasEngineRoomClearance + ".\n" +
-                    "First Time visit:" + s.lastEntranceInEngineRoom + ".\n" +
-                    "Lateset Time visit:" + s.lastExitFromEngineRoom + ".\n");
+            Debug.Log("Name: " + s.name + ".\n" +
+                 "Employee_ID:" + s.employeeId + ".\n" +
+                 "Has engine room clearence:" + s.hasEngineRoomClearance + ".\n" +
+                 "First Time visit:" + s.lastEntranceInEngineRoom + ".\n" +
+                 "Lateset Time visit:" + s.lastExitFromEngineRoom + ".\n");
         }
     }
 }

@@ -1,29 +1,33 @@
+using Environment;
+using JetBrains.Annotations;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 namespace Utilies
 { 
-   public class Hash_Map : MonoBehaviour
+   public class Hash_Map
    {
-       private List<int>[] hash_map;
+       private List<Student_c>[] hash_map;
 
        public Hash_Map()
        {
-            hash_map = new[] { new List<int>() };
+            hash_map = new[] { new List<Student_c>() };
        }
-       public static int computer_hash(int value_to_hash, int hash_map_length)
+       public static int computer_hash(string value_to_hash, int hash_map_length)
        {
            if (hash_map_length == 0)
            {
                return -1;
            }
 
-           return value_to_hash % hash_map_length;
+           
+           return (int)(DateTime.Parse(value_to_hash).Ticks % hash_map_length);
        }
 
-       public void put(int new_value)
+       public void put(Student_c new_value)
        {
-            int hash = computer_hash(new_value, hash_map.Length);
+            int hash = computer_hash(new_value.lastEntranceInEngineRoom, hash_map.Length);
 
             if(hash_map[hash].Count == 0)
             {
@@ -40,9 +44,9 @@ namespace Utilies
             }
        }
 
-       public int get(int new_value_search)
+       public Student_c get(string new_value_search)
        {
-            return -1;
+            return hash_map[computer_hash(new_value_search, hash_map.Length)][0];
        }
    }
 }

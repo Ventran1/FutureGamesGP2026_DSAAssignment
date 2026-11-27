@@ -19,8 +19,8 @@ Second is that i didn't know how much you acually was allowed to help as we wher
 know think it was worth to ask (not to say that you didn't want to help but how much you where allowed to).
 
 Week five:
-
-A lot more smooth sailing as i got a bit help now even with similiar issue like in week 4 and 2.
+First and foremost i'm confused on the second part of week 5 so i have and extra task for what i think im supposed to do.
+But other that that a lot more smooth sailing as i got a bit help now even with similiar issue like in week 4 and 2.
 Some corner stones for week 5 was already there form week 4 so it was ALOT easier and the Time messurment part was easy to find how to-
 but it was a no brainer how to use it in this context.
 Should be mention that i picked hashmap becuse a format of the code of hash was shown on week 5 lecture and i have already written-

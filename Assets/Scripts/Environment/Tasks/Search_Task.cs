@@ -1,8 +1,6 @@
 using Environment;
 using Environment.Tasks;
-using System;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 namespace Assets.Scripts.Environment.Tasks
@@ -14,6 +12,7 @@ namespace Assets.Scripts.Environment.Tasks
         [SerializeField] private TextAsset json_file;
         [SerializeField] private Read read;
 
+        private SpeedMessurment sm = new();
         private static int BinarySearch(List<Student_c> element ,string x)
         {
             int low = 0;
@@ -35,6 +34,7 @@ namespace Assets.Scripts.Environment.Tasks
 
         public override void Execute()
         {
+            sm.StartTimer();
 
             string x = "2234-08-09T22:13:12";
 
@@ -52,6 +52,8 @@ namespace Assets.Scripts.Environment.Tasks
                  "Has engine room clearence:" + s.hasEngineRoomClearance + ".\n" +
                  "First Time visit:" + s.lastEntranceInEngineRoom + ".\n" +
                  "Lateset Time visit:" + s.lastExitFromEngineRoom + ".\n");
+
+            sm.StopTimer();
         }
     }
 }

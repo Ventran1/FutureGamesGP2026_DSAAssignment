@@ -1,0 +1,36 @@
+Ok lets start out of week one:
+
+I was already aware stacks and heaps (but the reminder was good as i needed a reminder everything).
+Back in the day i have been following c++ tutorials in wish i have stumbled upon on, tdlr it was not hard to understand on the lecture.
+
+Week two:
+
+Kinda easy just needed to find the code behind reading an json in unity witsh was propbaly the hardest part(ooo the forshadowing);
+
+Week three:
+
+A bit confused on how it was supposed to be sorted Array.Sort was fine after asking you.
+
+Week four:
+
+Not to sound like an emo but... pain && frustartion.
+First as mentioned on week 2 finding answer or an semblance of an answer was practally nowhere to be found.
+Second is that i didn't know how much you acually was allowed to help as we where supposed to make this on our own so i didn't-
+know think it was worth to ask (not to say that you didn't want to help but how much you where allowed to).
+
+Week five:
+
+A lot more smooth sailing as i got a bit help now even with similiar issue like in week 4 and 2.
+Some corner stones for week 5 was already there form week 4 so it was ALOT easier and the Time messurment part was easy to find how to-
+but it was a no brainer how to use it in this context.
+Should be mention that i picked hashmap becuse a format of the code of hash was shown on week 5 lecture and i have already written-
+it off and time constraints as i started on week 5 in 25 of november.
+
+
+Why theres an speed difference between binary tree and hashmap:
+
+Hashmap o(1): Is faster becuse it takes the space and allocated based on the value(i dont know the math term for it). 
+
+Binary tree o(log): Is slower becuse of linear space of log value in other word as it grows so it also doubble its size.
+
+Would be my guess but not entrarly sure. 

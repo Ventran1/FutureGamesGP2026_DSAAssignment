@@ -5647,7 +5647,7 @@ PrefabInstance:
       objectReference: {fileID: 4900000, guid: b24b39698af735f429e4b8a173b60d86, type: 3}
     - target: {fileID: 1261029998129311158, guid: 7d560e7070230eb46aeb1576bedf22f3, type: 3}
       propertyPath: tasks.que.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1261029998129311158, guid: 7d560e7070230eb46aeb1576bedf22f3, type: 3}
       propertyPath: 'tasks.que.Array.data[0]'
@@ -5661,6 +5661,10 @@ PrefabInstance:
       propertyPath: 'tasks.que.Array.data[2]'
       value: 
       objectReference: {fileID: 11400000, guid: 09a68694b7c2e0e48a71d709450b6406, type: 2}
+    - target: {fileID: 1261029998129311158, guid: 7d560e7070230eb46aeb1576bedf22f3, type: 3}
+      propertyPath: 'tasks.que.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 479fad1a86975544795d1b0958538ce7, type: 2}
     - target: {fileID: 5694532769315531512, guid: 7d560e7070230eb46aeb1576bedf22f3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

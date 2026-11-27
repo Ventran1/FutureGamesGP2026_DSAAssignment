@@ -13,7 +13,7 @@ namespace Assets.Scripts.Environment.Tasks {
 
         [SerializeField] private TextAsset json_file;
         [SerializeField] private Read read;
-        private Hash_Map hm = new();
+        private HashMap hm = new();
         public override void Execute() {
 
             List<Student_c> elements = new(read.employee);
@@ -23,16 +23,16 @@ namespace Assets.Scripts.Environment.Tasks {
                 elements.Add(read.employee[i]);
             }
 
-            foreach (Student_c s in elements) {
+            foreach (Student_c s in elements) { hm.put(s); }
 
-                hm.put(s);
-               Debug.Log("Name: " + s.name + ".\n" +
-                     "Employee_ID:" + s.employeeId + ".\n" +
-                     "Has engine room clearence:" + s.hasEngineRoomClearance + ".\n" +
-                     "First Time visit:" + s.lastEntranceInEngineRoom + ".\n" +
-                     "Lateset Time visit:" + s.lastExitFromEngineRoom + ".\n");
-            }
             Student_c a = hm.get("2234-08-09T22:13:12");
+
+            Debug.Log("Name: " + a.name + ".\n" +
+                     "Employee_ID:" + a.employeeId + ".\n" +
+                     "Has engine room clearence:" + a.hasEngineRoomClearance + ".\n" +
+                     "First Time visit:" + a.lastEntranceInEngineRoom + ".\n" +
+                     "Lateset Time visit:" + a.lastExitFromEngineRoom + ".\n");
+
         }
     }
 }

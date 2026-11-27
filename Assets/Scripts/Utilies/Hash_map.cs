@@ -6,11 +6,11 @@ using UnityEngine;
 
 namespace Utilies
 { 
-   public class Hash_Map
+   public class HashMap
    {
        private List<Student_c>[] hash_map;
 
-       public Hash_Map()
+       public HashMap()
        {
             hash_map = new[] { new List<Student_c>() };
        }
